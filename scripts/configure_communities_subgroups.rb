@@ -18,7 +18,7 @@ js_field = esn_theme.theme_fields.find_or_initialize_by(
   type_id: ThemeField.types[:js]
 )
 
-js_field.value = <<~JS
+js_field.value = <<~'JS'
   import { apiInitializer } from "discourse/lib/api";
 
   const COMMUNITY_SECTIONS = [
@@ -60,9 +60,11 @@ js_field.value = <<~JS
     boxes.forEach((box) => {
       const link = box.querySelector("a[href*='/c/esn-communities/']");
       if (link) {
-        const match = link.getAttribute("href").match(/\/c\/esn-communities\/([^/]+)/);
-        if (match) {
-          boxBySlug.set(match[1], box);
+        const href = link.getAttribute("href") || "";
+        const after = href.split("/c/esn-communities/")[1];
+        const slug = after ? after.split("/")[0] : null;
+        if (slug) {
+          boxBySlug.set(slug, box);
         }
       }
     });
@@ -173,4 +175,6 @@ unless css_field.value.to_s.include?(marker)
 end
 
 esn_theme.save!
-puts "Saved ESN Community Subcategory Groups JS & SCSS into Theme ##{esn_theme.id} (#{esn_theme.name})"
+esn_theme.update_javascript_cache!
+has_err = esn_theme.javascript_cache&.content.to_s.include?("Theme error") || esn_theme.theme_fields.where.not(error: nil).exists?
+puts "Saved ESN Community Subcategory Groups JS & SCSS into Theme ##{esn_theme.id} (#{esn_theme.name}) | JS/SCSS errors: #{has_err}"
