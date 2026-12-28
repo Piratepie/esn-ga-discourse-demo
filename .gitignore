@@ -1,0 +1,5 @@
+# Local Discourse source checkout created by start-demo scripts
+discourse-src/
+*.log
+.DS_Store
+Thumbs.db
