@@ -1,6 +1,6 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~15.4 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **511 topics**, **2,029 posts**, **121 polls**, **31 collaborative Wikis**, and **38 active Assignments**.
+A self-contained, GitHub-ready demo package (~15.9 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **511 topics**, **2,029 posts**, **121 polls**, **31 collaborative Wikis**, **38 active Assignments**, **16 real-time Chat & DM channels (61 messages)**, and **11 formal Private Message threads**.
 
 > **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
@@ -76,6 +76,11 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 
 - **ESN Visual Identity & WCAG Accessibility:** Official ESN primary logotype (Light & Dark variants), standalone ESN Star icons, static five-colour ESN brand bar, built-in **Lato** + **Oswald** typography, and **ESN Light (WCAG AAA `#2e3192`)** + **ESN Dark (`#00aeef`)** colour schemes.
 - **Topic `#18` — Collaborative Wiki Co-Drafting (`18 posts`):** Multi-NO co-editing across **5 tracked Wiki revisions** (Post `#5`), inline quotes, footnotes, collapsible diff drawer, checklist, rhetorical poll, and embedded illustration.
+- **Visual Category Grouping (Official `discourse-category-groups-component` + ESN Communities Subgroups):**
+  - `/categories` is visually split into **3 clear ESN governance zones** (*From ESN International & Board*, *Inside the General Assembly (GA-Only)*, *Outside the General Assembly (Communities & Network)*) plus *Staff & Administration (Internal)*, with an extra link row to `/guidelines`.
+  - `/c/esn-communities/14` groups the 6 isolated communities into **3 matching visual sections** (*Student Impact & Programmes*, *Network & Financial Operations*, *Brand, Communications & Digital*) while hiding empty sections per user role.
+- **Real-Time Chat, DM Channels & Group Inboxes (`/chat`, `/u/admin/messages`, `/g/ga_chairing_team/messages`):**
+  - **10 real-time Chat DM channels** (5 one-on-one DMs with `@admin` + 5 multi-person Group DMs), **6 Category Chat channels** (inheriting strict per-category permissions), and **11 formal Private Message threads** including 3 confidential `ga_chairing_team` Group Inbox requests.
 - **Topic `#29` — 82-Post GA Mega-Thread (4+ Full Discourse Pages):** Travel Fund Rules Reform debate with **45 unique participants** (all 42 NOs + GA CT), threaded quote-replies, budget-neutral 3-Tier Distance & Green Travel simulation table, mid-thread compromise poll, **3 Post-Level Assignments** (`#50`, `#57`, `#60`), and 11 formal NO co-sponsor sign-ons.
 - **Discourse Assign Showcase (`38 active assignments`):** Full **`New` / `In Progress` / `Done`** status badges across 35 Topic assignments, 3 Post-level assignments inside `#29`, and 2 Group assignments (`@ga_chairing_team` on `#231` and `@community_it` on `#213`).
 - **`General` Lounge (`32 topics`):** Shared network-wide watercooler open to all logged-in ESN members (`trust_level_0`) with introductions, personal Erasmus stories, city hidden gems, comfort-food & travel polls, and collaborative Wikis.
@@ -93,8 +98,8 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 ---
 
 ## Package Contents & Upgrade Notes
-- `backup/discourse_development.dump` (`~7.8 MB`) — Complete PostgreSQL dump of the 110-user / 511-topic / 2,029-post / 121-poll / 31-Wiki / 38-assignment demo.
+- `backup/discourse_development.dump` (`~8.3 MB`) — Complete PostgreSQL dump of the 110-user / 511-topic / 2,029-post / 121-poll / 31-Wiki / 38-assignment / 16-chat-channel / Category Groups demo.
 - `backup/uploads.tar.gz` (`~7.6 MB`) — All official ESN logos, 108+ custom avatars, and 4 embedded visuals.
-- `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, Assign showcase, mega-thread, and Wave 1–5 seeding scripts.
+- `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, Assign showcase, mega-thread, DM/Chat, Category/Subcategory Groups, and Wave 1–5 seeding scripts.
 - `start-demo.sh` / `start-demo.ps1` — Automated restore & launch scripts.
 - **Upgrade-Safe Design:** Zero core Discourse code edits; uses only official bundled plugins and database/theme settings, so production upgrades run via one click in Admin → Upgrade (or `./launcher rebuild app` for major releases).
