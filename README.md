@@ -1,8 +1,8 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~8.6 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and pre-populated with realistic multi-country National Board discussions.
+A self-contained, GitHub-ready demo package (~10.7 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **38 multi-level ESN accounts**, **90 topics**, and **254 posts**.
 
-> **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
+> **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
 ---
 
@@ -30,40 +30,58 @@ Once running, open **`http://localhost:3000`** in your browser *(MailHog test em
 
 ---
 
-## Demo Login Credentials
+## Multi-Level Demo Accounts (Try Switching Roles!)
 
-Because the forum is configured as a **private, login-required General Assembly workspace**, sign in with any of these demo accounts:
+Because the forum is a **private, login-required workspace**, sign in with any of the accounts below to experience ESN's three organisational levels and strict role-based isolation:
 
-| Role | Username / Email | Password |
+### 1. Local Section Level *(Community-Only — Zero GA Access)*
+| Organisation & Role | Username | Password |
 |---|---|---|
-| **GA Chair (Admin / Moderator)** | `admin` / `admin@localhost.test` | `LocalAdmin123456!` |
-| **ESN Belgium** *(Voting Delegate)* | `nb_demo_belgium` | `EsnDemoPassword2026!` |
-| **ESN Germany** *(President)* | `nb_demo_germany` | `EsnDemoPassword2026!` |
-| **ESN Spain** *(National Representative)* | `nb_demo_spain` | `EsnDemoPassword2026!` |
-| **ESN The Netherlands** *(Treasurer)* | `nb_demo_netherlands` | `EsnDemoPassword2026!` |
-| **ESN Greece** *(President)* | `nb_demo_greece` | `EsnDemoPassword2026!` |
-| **ESN Poland** *(Vice President)* | `nb_demo_poland` | `EsnDemoPassword2026!` |
-| **ESN Italy** *(Communication Manager)* | `nb_demo_italy` | `EsnDemoPassword2026!` |
-| **ESN Sweden** *(National Representative)* | `nb_demo_sweden` | `EsnDemoPassword2026!` |
+| **ESN Madrid** *(Local Education Coordinator)* | `local_comm_madrid` | `EsnDemoPassword2026!` |
+| **ESN Krakow** *(Local Communication Manager)* | `local_comm_krakow` | `EsnDemoPassword2026!` |
+| **ESN Utrecht** *(Local Inclusion Officer)* | `local_comm_utrecht` | `EsnDemoPassword2026!` |
+| **ESN Bologna** *(Local Webmaster)* | `local_comm_bologna` | `EsnDemoPassword2026!` |
 
-*Try logging in as `nb_demo_belgium` to see the exact National Board experience (the private `GA Chairing Team` category is hidden), and as `admin` to inspect moderation, policy tracking, and ESN theme settings.*
+### 2. National Level *(16 National Boards — Full GA & Peer Exchange Access)*
+Password for all National Board accounts: **`EsnDemoPassword2026!`**
+- `nb_demo_belgium` (*ESN Belgium*), `nb_demo_germany` (*ESN Germany*), `nb_demo_spain` (*ESN Spain*), `nb_demo_netherlands` (*ESN The Netherlands*), `nb_demo_greece` (*ESN Greece*), `nb_demo_poland` (*ESN Poland*), `nb_demo_italy` (*ESN Italy*), `nb_demo_sweden` (*ESN Sweden*), `nb_demo_france` (*ESN France*), `nb_demo_portugal` (*ESN Portugal*), `nb_demo_czechia` (*ESN Czech Republic*), `nb_demo_finland` (*ESN Finland*), `nb_demo_austria` (*ESN Austria*), `nb_demo_ireland` (*ESN Ireland*), `nb_demo_hungary` (*ESN Hungary*), `nb_demo_estonia` (*ESN Estonia*).
 
----
+### 3. ESN International Level *(Statutory Bodies & Support Structures)*
+| Body / Structure | Demo Account(s) | Password |
+|---|---|---|
+| **GA Chairing Team** *(Admins & Moderators)* | `admin` (`admin@localhost.test`), `ga_administrator`, `ga_secretary` | `LocalAdmin123456!` *(admin)* / `EsnDemoPassword2026!` *(others)* |
+| **International Board (IB)** | `ib_president`, `ib_treasurer`, `ib_comms`, `ib_vp_dev`, `sir_pixelot` *(WPA)*, `baroness_gavelina` *(VPG)* | `EsnDemoPassword2026!` |
+| **Audit Commission (AC)** | `ac_main_auditor`, `ac_procedural` | `EsnDemoPassword2026!` |
+| **Arbitration Board (AB)** | `ab_main_arbitrator` | `EsnDemoPassword2026!` |
+| **Support Structures** | `ss_comcom_chair` *(ComCom)*, `ss_fico_chair` *(FICO)*, `ss_rst_coord` *(RST)*, `ss_edu_cm` *(Education CM)* | `EsnDemoPassword2026!` |
 
-## Guided Tour of What Is Inside
-
-- **ESN Visual Identity & WCAG Accessibility:** Official ESN primary logotype (Light and Dark variants), standalone ESN Star icons, static five-colour ESN brand bar, built-in **Lato** + **Oswald** typography, and **ESN Light (WCAG AAA `#2e3192`)** + **ESN Dark (`#00aeef`)** colour schemes.
-- **Topic `#18` — Collaborative Wiki Co-Drafting (`16 posts`):** Watch four National Boards co-edit a live Internal Rules amendment draft across **5 tracked revisions** (Post `#5`), complete with inline quoting, footnotes, collapsible diff drawer, checklist, and embedded illustration.
-- **Topic `#29` — Travel Fund Rules Reform Debate (`14 posts`):** Multi-round compromise negotiation featuring comparison tables, a second Collaborative Wiki draft (Post `#12`), click-to-reveal spoilers, a non-binding temperature-check poll, and an embedded illustration.
-- **Topic `#32` — Semi-Virtual GA & Article 38.13 Safeguards (`14 posts`):** Operational debate with checklists, footnotes, spoilers, poll, and quorum visual.
-- **Topic `#33` — Mailing Lists vs. Discourse Forum (`13 posts`):** Candid National Board comparison with collapsible pain-points table, spoilers, rhetorical polls, and comic illustration.
-- **Topic `#17` & `#34` — Statutory Notices:** Automatic local-timezone milestone dates (`discourse-local-dates`), interactive **Event RSVPs** (`discourse-events`), and **Policy Read-Acknowledgements** (`discourse-policy`).
-- **Topics `#19`, `#26`, `#30` — Authoritative Q&A:** Official GA CT answers highlighted with **Discourse Solved**.
-- **`/guidelines` — Community Guidelines & Code of Conduct:** Embeds the ESN Code of Conduct, all 13 Online Etiquette rules, Inclusive Communication standards, and the moderation vs. Arbitration Board sanctioning boundary.
+### 30-Second Permission Isolation Walkthrough
+1. Log in as **`local_comm_madrid`** → verify you see **only `ESN Communities`** (all statutory GA and National Boards categories are completely hidden).
+2. Log in as **`nb_demo_belgium`** → verify you see all **6 GA & National Board categories + `ESN Communities`**, while the private **GA Chairing Team** category remains hidden.
+3. Log in as **`admin`** → inspect moderation tools, Policy acknowledgement trackers, Staff Assignments, Wiki revision controls, and ESN VIM theme settings.
 
 ---
 
-## Package Contents
-- `backup/discourse_development.dump` — Compressed PostgreSQL dump of the entire demo state (`~6.4 MB`).
-- `backup/uploads.tar.gz` — All uploaded ESN logos, 11 custom cartoon avatars, and 4 embedded visuals (`~2.2 MB`).
+## Guided Tour of Flagship Threads & Features
+
+- **ESN Visual Identity & WCAG Accessibility:** Official ESN primary logotype (Light & Dark variants), standalone ESN Star icons, static five-colour ESN brand bar, built-in **Lato** + **Oswald** typography, and **ESN Light (WCAG AAA `#2e3192`)** + **ESN Dark (`#00aeef`)** colour schemes.
+- **Topic `#18` — Collaborative Wiki Co-Drafting (`18 posts`):** Multi-NO co-editing across **5 tracked Wiki revisions** (Post `#5`), inline quotes, footnotes, collapsible diff drawer, checklist, rhetorical poll, and embedded illustration.
+- **Topic `#29` — Travel Fund Rules Reform Debate (`15 posts`):** Multi-country compromise negotiation with comparison tables, a second Collaborative Wiki draft (Post `#12`), click-to-reveal spoilers, poll chart, and embedded illustration.
+- **Topic `#32` (`15 posts`) & `#33` (`14 posts`):** Semi-Virtual GA & Article 38.13 safeguards and candid Mailing Lists vs. Forum feedback with spoilers, polls, and visuals.
+- **Topics `#89`–`/t/94` — Five Multi-Layered Showcase Threads:**
+  - `/t/89` — *2027 Annual Budget Overview & Line-Item Q&A* (EUR budget variance table, IB Treasurer, AC, FICO, NO Treasurers)
+  - `/t/90` — *Statutory Amendment Walkthrough (Statutes Art. 70)* (quorum & majority thresholds table, Language Auditors checklist, readiness poll)
+  - `/t/91` — *EGM 2027 OC Online Candidacy Presentation Call* (Event RSVP + Policy acknowledgement)
+  - `/t/92` — *Collaborative Wiki Template: Annual NO GA Report* (editable Wiki template under Statutes Art. 20.1 f)(i))
+  - `/t/94` — *Action Plan 2026–2027 Mid-Term Accountability Tracker* (status table across Actions 2.5, 3.6, 3.15, and 5.20, Event RSVP, and priority pulse poll)
+- **Topics `#85`–`/t/87` (`ESN Communities`):** Local Section + Support Structure collaboration (Education welcome surveys, ComCom VIM contrast clinic, FICO & RST corner).
+- **Topics `#19`, `#26`, `#30`, `#81`, `#82`:** Authoritative GA CT Q&As highlighted with **Discourse Solved**.
+- **Topic `#88` (`Governance Reference & Guides`) & `/guidelines`:** Role-Based Permissions, Email Digests & Mobile App guide plus custom ESN Code of Conduct & 13 Online Etiquette rules.
+
+---
+
+## Package Contents & Upgrade Notes
+- `backup/discourse_development.dump` (`~6.5 MB`) — Complete PostgreSQL dump of the 38-user / 90-topic / 254-post demo.
+- `backup/uploads.tar.gz` (`~4.2 MB`) — All official ESN logos, 36 custom avatars, and 4 embedded visuals.
 - `start-demo.sh` / `start-demo.ps1` — Automated restore & launch scripts.
+- **Upgrade-Safe Design:** Zero core Discourse code edits; uses only official bundled plugins and database/theme settings, so production upgrades run via one click in Admin → Upgrade (or `./launcher rebuild app` for major releases).
