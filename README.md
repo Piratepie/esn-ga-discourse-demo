@@ -1,6 +1,6 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~10.7 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **38 multi-level ESN accounts**, **90 topics**, and **254 posts**.
+A self-contained, GitHub-ready demo package (~14.6 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **237 topics**, **848 posts**, **54 polls**, and **14 collaborative Wikis**.
 
 > **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
@@ -34,26 +34,32 @@ Once running, open **`http://localhost:3000`** in your browser *(MailHog test em
 
 Because the forum is a **private, login-required workspace**, sign in with any of the accounts below to experience ESN's three organisational levels and strict role-based isolation:
 
-### 1. Local Section Level *(Community-Only — Zero GA Access)*
+### 1. Local Section Level *(44 Strictly Isolated Community Volunteers — Zero GA Access)*
+Each local section account belongs to **exactly one** `community_*` group across Europe (Education, BFC, HRN, T&A, Communication, or IT) so they only see their own community:
+
 | Organisation & Role | Username | Password |
 |---|---|---|
 | **ESN Madrid** *(Local Education Coordinator)* | `local_comm_madrid` | `EsnDemoPassword2026!` |
 | **ESN Krakow** *(Local Communication Manager)* | `local_comm_krakow` | `EsnDemoPassword2026!` |
 | **ESN Utrecht** *(Local Inclusion Officer)* | `local_comm_utrecht` | `EsnDemoPassword2026!` |
 | **ESN Bologna** *(Local Webmaster)* | `local_comm_bologna` | `EsnDemoPassword2026!` |
+| **ESN Charles University** *(Local Partnerships — BFC)* | `local_bfc_prague` | `EsnDemoPassword2026!` |
+| **ESN Lisboa** *(Local Trainer — T&A)* | `local_ta_lisbon` | `EsnDemoPassword2026!` |
+| **ESN Reykjavík** *(Local Digital Tools Lead — IT)* | `local_it_reykjavik` | `EsnDemoPassword2026!` |
+*(Plus 37 more isolated local section volunteers across Ghent, Graz, Leuven, Tallinn, Bordeaux, Thessaloniki, Munich, Palermo, Gdańsk, Coimbra, Bratislava, Ljubljana, Zagreb, Belgrade, Brno, Uppsala, Aarhus, Zürich, Vienna, Cork, Debrecen, Sofia, Tartu, Seville, Porto, Antwerp, Köln, Milan, Warsaw, Tampere, Lyon, Bucharest, Vilnius, Ankara, Split, Riga, and Helsinki.)*
 
-### 2. National Level *(16 National Boards — Full GA & Peer Exchange Access)*
+### 2. National Level *(42 National Boards — Full GA & Peer Exchange Access)*
 Password for all National Board accounts: **`EsnDemoPassword2026!`**
-- `nb_demo_belgium` (*ESN Belgium*), `nb_demo_germany` (*ESN Germany*), `nb_demo_spain` (*ESN Spain*), `nb_demo_netherlands` (*ESN The Netherlands*), `nb_demo_greece` (*ESN Greece*), `nb_demo_poland` (*ESN Poland*), `nb_demo_italy` (*ESN Italy*), `nb_demo_sweden` (*ESN Sweden*), `nb_demo_france` (*ESN France*), `nb_demo_portugal` (*ESN Portugal*), `nb_demo_czechia` (*ESN Czech Republic*), `nb_demo_finland` (*ESN Finland*), `nb_demo_austria` (*ESN Austria*), `nb_demo_ireland` (*ESN Ireland*), `nb_demo_hungary` (*ESN Hungary*), `nb_demo_estonia` (*ESN Estonia*).
+- Covers 42 ESN National Organisations (`nb_demo_belgium`, `nb_demo_germany`, `nb_demo_spain`, `nb_demo_netherlands`, `nb_demo_greece`, `nb_demo_poland`, `nb_demo_italy`, `nb_demo_sweden`, `nb_demo_france`, `nb_demo_portugal`, `nb_demo_czechia`, `nb_demo_finland`, `nb_demo_austria`, `nb_demo_ireland`, `nb_demo_hungary`, `nb_demo_estonia`, `nb_demo_denmark`, `nb_demo_norway`, `nb_demo_switzerland`, `nb_demo_croatia`, `nb_demo_romania`, `nb_demo_lithuania`, `nb_demo_slovenia`, `nb_demo_turkiye`, `nb_demo_bulgaria`, `nb_demo_cyprus`, `nb_demo_georgia`, `nb_demo_iceland`, `nb_demo_latvia`, `nb_demo_liecht`, `nb_demo_luxembourg`, `nb_demo_malta`, `nb_demo_mkd`, `nb_demo_serbia`, `nb_demo_slovakia`, `nb_demo_ukraine`, `nb_demo_uk`, `nb_demo_azerbaijan`, `nb_demo_armenia`, `nb_demo_bosnia`, `nb_demo_albania`, `nb_demo_moldova`).
 
-### 3. ESN International Level *(Statutory Bodies & Support Structures)*
+### 3. ESN International Level *(Statutory Bodies, Community Managers & Support Structures)*
 | Body / Structure | Demo Account(s) | Password |
 |---|---|---|
 | **GA Chairing Team** *(Admins & Moderators)* | `admin` (`admin@localhost.test`), `ga_administrator`, `ga_secretary` | `LocalAdmin123456!` *(admin)* / `EsnDemoPassword2026!` *(others)* |
 | **International Board (IB)** | `ib_president`, `ib_treasurer`, `ib_comms`, `ib_vp_dev`, `sir_pixelot` *(WPA)*, `baroness_gavelina` *(VPG)* | `EsnDemoPassword2026!` |
 | **Audit Commission (AC)** | `ac_main_auditor`, `ac_procedural` | `EsnDemoPassword2026!` |
 | **Arbitration Board (AB)** | `ab_main_arbitrator` | `EsnDemoPassword2026!` |
-| **Support Structures** | `ss_comcom_chair` *(ComCom)*, `ss_fico_chair` *(FICO)*, `ss_rst_coord` *(RST)*, `ss_edu_cm` *(Education CM)* | `EsnDemoPassword2026!` |
+| **Community Managers & Support Structures** | `cm_bfc`, `cm_comms`, `cm_hrn`, `cm_ta`, `cm_it`, `ss_edu_cm`, `ss_comcom_chair`, `ss_fico_chair`, `ss_rst_coord`, `ss_ice_chair`, `it_demo_dev_nl`, `it_demo_webmaster_es` | `EsnDemoPassword2026!` |
 
 ### 30-Second Permission Isolation Walkthrough
 1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
@@ -85,7 +91,8 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 ---
 
 ## Package Contents & Upgrade Notes
-- `backup/discourse_development.dump` (`~6.5 MB`) — Complete PostgreSQL dump of the 38-user / 90-topic / 254-post demo.
-- `backup/uploads.tar.gz` (`~4.2 MB`) — All official ESN logos, 36 custom avatars, and 4 embedded visuals.
+- `backup/discourse_development.dump` (`~7.0 MB`) — Complete PostgreSQL dump of the 110-user / 237-topic / 848-post / 54-poll / 14-Wiki demo.
+- `backup/uploads.tar.gz` (`~7.6 MB`) — All official ESN logos, 108+ custom avatars, and 4 embedded visuals.
+- `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, and Wave 1–4 seeding scripts.
 - `start-demo.sh` / `start-demo.ps1` — Automated restore & launch scripts.
 - **Upgrade-Safe Design:** Zero core Discourse code edits; uses only official bundled plugins and database/theme settings, so production upgrades run via one click in Admin → Upgrade (or `./launcher rebuild app` for major releases).
