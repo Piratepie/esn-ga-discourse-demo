@@ -1,6 +1,6 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~10.7 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **38 multi-level ESN accounts**, **90 topics**, and **254 posts**.
+A self-contained, GitHub-ready demo package (~12 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **54 multi-level ESN accounts**, **103 topics**, and **305 posts**.
 
 > **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
@@ -34,17 +34,18 @@ Once running, open **`http://localhost:3000`** in your browser *(MailHog test em
 
 Because the forum is a **private, login-required workspace**, sign in with any of the accounts below to experience ESN's three organisational levels and strict role-based isolation:
 
-### 1. Local Section Level *(Community-Only — Zero GA Access)*
-| Organisation & Role | Username | Password |
-|---|---|---|
-| **ESN Madrid** *(Local Education Coordinator)* | `local_comm_madrid` | `EsnDemoPassword2026!` |
-| **ESN Krakow** *(Local Communication Manager)* | `local_comm_krakow` | `EsnDemoPassword2026!` |
-| **ESN Utrecht** *(Local Inclusion Officer)* | `local_comm_utrecht` | `EsnDemoPassword2026!` |
-| **ESN Bologna** *(Local Webmaster)* | `local_comm_bologna` | `EsnDemoPassword2026!` |
+### 1. Local Section Level *(Community-Only — Strictly Isolated Per Community, Zero GA Access)*
+Password for all Local Community accounts: **`EsnDemoPassword2026!`**
+- **IT (`community_it`):** `local_comm_bologna` (*ESN Bologna*), `local_it_lyon` (*ESN CosmoLyon*)
+- **Communication (`community_comms`):** `local_comm_krakow` (*ESN Krakow*), `local_comms_porto` (*ESN Porto*)
+- **Education (`community_education`):** `local_comm_madrid` (*ESN Madrid*), `local_edu_helsinki` (*ESN Uni Helsinki*)
+- **HR & Network (`community_hrn`):** `local_comm_utrecht` (*ESN Utrecht*), `local_hrn_zagreb` (*ESN Zagreb*)
+- **Business & Finance (`community_bfc`):** `local_bfc_munich` (*ESN TUMi München*), `local_bfc_prague` (*ESN Charles University*)
+- **Training & Activities (`community_ta`):** `local_ta_lisbon` (*ESN Lisboa*), `local_ta_vienna` (*ESN Uni Wien*)
 
-### 2. National Level *(16 National Boards — Full GA & Peer Exchange Access)*
+### 2. National Level *(24 National Boards — Full GA & Peer Exchange Access)*
 Password for all National Board accounts: **`EsnDemoPassword2026!`**
-- `nb_demo_belgium` (*ESN Belgium*), `nb_demo_germany` (*ESN Germany*), `nb_demo_spain` (*ESN Spain*), `nb_demo_netherlands` (*ESN The Netherlands*), `nb_demo_greece` (*ESN Greece*), `nb_demo_poland` (*ESN Poland*), `nb_demo_italy` (*ESN Italy*), `nb_demo_sweden` (*ESN Sweden*), `nb_demo_france` (*ESN France*), `nb_demo_portugal` (*ESN Portugal*), `nb_demo_czechia` (*ESN Czech Republic*), `nb_demo_finland` (*ESN Finland*), `nb_demo_austria` (*ESN Austria*), `nb_demo_ireland` (*ESN Ireland*), `nb_demo_hungary` (*ESN Hungary*), `nb_demo_estonia` (*ESN Estonia*).
+- `nb_demo_belgium`, `nb_demo_germany`, `nb_demo_spain`, `nb_demo_netherlands`, `nb_demo_greece`, `nb_demo_poland`, `nb_demo_italy`, `nb_demo_sweden`, `nb_demo_france`, `nb_demo_portugal`, `nb_demo_czechia`, `nb_demo_finland`, `nb_demo_austria`, `nb_demo_ireland`, `nb_demo_hungary`, `nb_demo_estonia`, `nb_demo_denmark`, `nb_demo_norway`, `nb_demo_switzerland`, `nb_demo_croatia`, `nb_demo_romania`, `nb_demo_lithuania`, `nb_demo_slovenia`, `nb_demo_turkiye`.
 
 ### 3. ESN International Level *(Statutory Bodies & Support Structures)*
 | Body / Structure | Demo Account(s) | Password |
