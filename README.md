@@ -56,9 +56,13 @@ Password for all National Board accounts: **`EsnDemoPassword2026!`**
 | **Support Structures** | `ss_comcom_chair` *(ComCom)*, `ss_fico_chair` *(FICO)*, `ss_rst_coord` *(RST)*, `ss_edu_cm` *(Education CM)* | `EsnDemoPassword2026!` |
 
 ### 30-Second Permission Isolation Walkthrough
-1. Log in as **`local_comm_madrid`** → verify you see **only `ESN Communities`** (all statutory GA and National Boards categories are completely hidden).
-2. Log in as **`nb_demo_belgium`** → verify you see all **6 GA & National Board categories + `ESN Communities`**, while the private **GA Chairing Team** category remains hidden.
-3. Log in as **`admin`** → inspect moderation tools, Policy acknowledgement trackers, Staff Assignments, Wiki revision controls, and ESN VIM theme settings.
+1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
+2. Log in as **`local_comm_madrid`** (`community_education` only) → verify you see **only `ESN Communities → Education (EduCom)`**.
+3. Log in as **`nb_demo_italy`** (`national_boards` + `community_comms`) → verify you see all **6 GA & National Board categories + `Communication` only** among communities (zero IT, Education, BFC, HRN, or T&A leakage).
+4. Log in as **`admin`** → inspect moderation tools, Policy acknowledgement trackers, Staff Assignments, Wiki revision controls, ESN Accounts OAuth 2.0 settings, and ESN VIM theme settings.
+
+### ESN International Accounts OAuth 2.0
+The login screen is pre-configured with **`Log in with ESN Accounts`** (`discourse-oauth2-basic` against `https://accounts.esn.org/oauth`). See [OAUTH_SETUP.md](OAUTH_SETUP.md) for the exact endpoints, scope, UserInfo mappings, callback URL, and how to plug in your Client ID and Client Secret.
 
 ---
 
