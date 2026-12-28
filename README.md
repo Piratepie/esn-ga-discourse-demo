@@ -1,6 +1,6 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~14.6 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **237 topics**, **848 posts**, **54 polls**, and **14 collaborative Wikis**.
+A self-contained, GitHub-ready demo package (~15.4 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **511 topics**, **2,029 posts**, **121 polls**, **31 collaborative Wikis**, and **38 active Assignments**.
 
 > **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
@@ -62,7 +62,7 @@ Password for all National Board accounts: **`EsnDemoPassword2026!`**
 | **Community Managers & Support Structures** | `cm_bfc`, `cm_comms`, `cm_hrn`, `cm_ta`, `cm_it`, `ss_edu_cm`, `ss_comcom_chair`, `ss_fico_chair`, `ss_rst_coord`, `ss_ice_chair`, `it_demo_dev_nl`, `it_demo_webmaster_es` | `EsnDemoPassword2026!` |
 
 ### 30-Second Permission Isolation Walkthrough
-1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
+1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `General` (shared ESN lounge) and `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
 2. Log in as **`local_comm_madrid`** (`community_education` only) → verify you see **only `ESN Communities → Education (EduCom)`**.
 3. Log in as **`nb_demo_italy`** (`national_boards` + `community_comms`) → verify you see all **6 GA & National Board categories + `Communication` only** among communities (zero IT, Education, BFC, HRN, or T&A leakage).
 4. Log in as **`admin`** → inspect moderation tools, Policy acknowledgement trackers, Staff Assignments, Wiki revision controls, ESN Accounts OAuth 2.0 settings, and ESN VIM theme settings.
@@ -76,7 +76,9 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 
 - **ESN Visual Identity & WCAG Accessibility:** Official ESN primary logotype (Light & Dark variants), standalone ESN Star icons, static five-colour ESN brand bar, built-in **Lato** + **Oswald** typography, and **ESN Light (WCAG AAA `#2e3192`)** + **ESN Dark (`#00aeef`)** colour schemes.
 - **Topic `#18` — Collaborative Wiki Co-Drafting (`18 posts`):** Multi-NO co-editing across **5 tracked Wiki revisions** (Post `#5`), inline quotes, footnotes, collapsible diff drawer, checklist, rhetorical poll, and embedded illustration.
-- **Topic `#29` — Travel Fund Rules Reform Debate (`15 posts`):** Multi-country compromise negotiation with comparison tables, a second Collaborative Wiki draft (Post `#12`), click-to-reveal spoilers, poll chart, and embedded illustration.
+- **Topic `#29` — 82-Post GA Mega-Thread (4+ Full Discourse Pages):** Travel Fund Rules Reform debate with **45 unique participants** (all 42 NOs + GA CT), threaded quote-replies, budget-neutral 3-Tier Distance & Green Travel simulation table, mid-thread compromise poll, **3 Post-Level Assignments** (`#50`, `#57`, `#60`), and 11 formal NO co-sponsor sign-ons.
+- **Discourse Assign Showcase (`38 active assignments`):** Full **`New` / `In Progress` / `Done`** status badges across 35 Topic assignments, 3 Post-level assignments inside `#29`, and 2 Group assignments (`@ga_chairing_team` on `#231` and `@community_it` on `#213`).
+- **`General` Lounge (`32 topics`):** Shared network-wide watercooler open to all logged-in ESN members (`trust_level_0`) with introductions, personal Erasmus stories, city hidden gems, comfort-food & travel polls, and collaborative Wikis.
 - **Topic `#32` (`15 posts`) & `#33` (`14 posts`):** Semi-Virtual GA & Article 38.13 safeguards and candid Mailing Lists vs. Forum feedback with spoilers, polls, and visuals.
 - **Topics `#89`–`/t/94` — Five Multi-Layered Showcase Threads:**
   - `/t/89` — *2027 Annual Budget Overview & Line-Item Q&A* (EUR budget variance table, IB Treasurer, AC, FICO, NO Treasurers)
@@ -91,8 +93,8 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 ---
 
 ## Package Contents & Upgrade Notes
-- `backup/discourse_development.dump` (`~7.0 MB`) — Complete PostgreSQL dump of the 110-user / 237-topic / 848-post / 54-poll / 14-Wiki demo.
+- `backup/discourse_development.dump` (`~7.8 MB`) — Complete PostgreSQL dump of the 110-user / 511-topic / 2,029-post / 121-poll / 31-Wiki / 38-assignment demo.
 - `backup/uploads.tar.gz` (`~7.6 MB`) — All official ESN logos, 108+ custom avatars, and 4 embedded visuals.
-- `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, and Wave 1–4 seeding scripts.
+- `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, Assign showcase, mega-thread, and Wave 1–5 seeding scripts.
 - `start-demo.sh` / `start-demo.ps1` — Automated restore & launch scripts.
 - **Upgrade-Safe Design:** Zero core Discourse code edits; uses only official bundled plugins and database/theme settings, so production upgrades run via one click in Admin → Upgrade (or `./launcher rebuild app` for major releases).
