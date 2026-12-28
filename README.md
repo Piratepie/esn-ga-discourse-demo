@@ -1,6 +1,6 @@
 # ESN General Assembly Discourse Demo
 
-A self-contained, GitHub-ready demo package (~14.6 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **237 topics**, **848 posts**, **54 polls**, and **14 collaborative Wikis**.
+A self-contained, GitHub-ready demo package (~14.7 MB) of the **ESN General Assembly Forum** prototype built on **Discourse**, branded to the official **ESN Visual Identity Manual (VIM)** and **ESN Inclusive Communication Manual**, and populated with **110 multi-level ESN accounts**, **251 topics**, **925 posts**, **58 polls**, and **15 collaborative Wikis**.
 
 > **Privacy & Anonymisation Notice:** All demo user accounts, email addresses (`*@localhost.test`), profile details, avatars, and contact signatures in this snapshot are 100% fictional and anonymised. No real personal data is included.
 
@@ -62,7 +62,7 @@ Password for all National Board accounts: **`EsnDemoPassword2026!`**
 | **Community Managers & Support Structures** | `cm_bfc`, `cm_comms`, `cm_hrn`, `cm_ta`, `cm_it`, `ss_edu_cm`, `ss_comcom_chair`, `ss_fico_chair`, `ss_rst_coord`, `ss_ice_chair`, `it_demo_dev_nl`, `it_demo_webmaster_es` | `EsnDemoPassword2026!` |
 
 ### 30-Second Permission Isolation Walkthrough
-1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
+1. Log in as **`local_comm_bologna`** (`community_it` only) → verify you see **only `General` (shared ESN lounge) and `ESN Communities → IT`** (cannot see Communication, Education, BFC, HRN, T&A, or any GA/NB categories).
 2. Log in as **`local_comm_madrid`** (`community_education` only) → verify you see **only `ESN Communities → Education (EduCom)`**.
 3. Log in as **`nb_demo_italy`** (`national_boards` + `community_comms`) → verify you see all **6 GA & National Board categories + `Communication` only** among communities (zero IT, Education, BFC, HRN, or T&A leakage).
 4. Log in as **`admin`** → inspect moderation tools, Policy acknowledgement trackers, Staff Assignments, Wiki revision controls, ESN Accounts OAuth 2.0 settings, and ESN VIM theme settings.
@@ -84,6 +84,7 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
   - `/t/91` — *EGM 2027 OC Online Candidacy Presentation Call* (Event RSVP + Policy acknowledgement)
   - `/t/92` — *Collaborative Wiki Template: Annual NO GA Report* (editable Wiki template under Statutes Art. 20.1 f)(i))
   - `/t/94` — *Action Plan 2026–2027 Mid-Term Accountability Tracker* (status table across Actions 2.5, 3.6, 3.15, and 5.20, Event RSVP, and priority pulse poll)
+- **`General` Lounge (16 topics / 79 posts):** Shared network-wide watercooler open to all logged-in ESN members (`trust_level_0`) with introductions, personal Erasmus stories, city hidden gems, exam-season check-ins, comfort-food & travel polls, and a collaborative ESN Road-Trip Playlist Wiki.
 - **Topics `#85`–`/t/87` (`ESN Communities`):** Local Section + Support Structure collaboration (Education welcome surveys, ComCom VIM contrast clinic, FICO & RST corner).
 - **Topics `#19`, `#26`, `#30`, `#81`, `#82`:** Authoritative GA CT Q&As highlighted with **Discourse Solved**.
 - **Topic `#88` (`Governance Reference & Guides`) & `/guidelines`:** Role-Based Permissions, Email Digests & Mobile App guide plus custom ESN Code of Conduct & 13 Online Etiquette rules.
@@ -91,7 +92,7 @@ The login screen is pre-configured with **`Log in with ESN Accounts`** (`discour
 ---
 
 ## Package Contents & Upgrade Notes
-- `backup/discourse_development.dump` (`~7.0 MB`) — Complete PostgreSQL dump of the 110-user / 237-topic / 848-post / 54-poll / 14-Wiki demo.
+- `backup/discourse_development.dump` (`~7.1 MB`) — Complete PostgreSQL dump of the 110-user / 251-topic / 925-post / 58-poll / 15-Wiki demo.
 - `backup/uploads.tar.gz` (`~7.6 MB`) — All official ESN logos, 108+ custom avatars, and 4 embedded visuals.
 - `scripts/` — Reproducible Ruby setup, isolation, OAuth 2.0, and Wave 1–4 seeding scripts.
 - `start-demo.sh` / `start-demo.ps1` — Automated restore & launch scripts.
